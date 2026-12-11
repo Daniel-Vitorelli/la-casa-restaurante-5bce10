@@ -1,2 +1,3 @@
-# la-casa-restaurante-5bce10
-Restaurante brasileiro em Ponta da Praia, Santos - site oficial
+# La Casa Restaurante
+
+Site gerado com dados publicos do Google Maps. Layout: Restaurante.
